@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "DigitDrill",
+    "slug": "digit-drill",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "digit-drill",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A12"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.digitdrill.app",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "This helps us show you relevant ads and improve DigitDrill for everyone."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A12"
+      },
+      "package": "com.digitdrill.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#7B6FFF"
+        }
+      ],
+      "expo-tracking-transparency"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
